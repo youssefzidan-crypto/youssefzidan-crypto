@@ -33,7 +33,8 @@
   <img src="https://skillicons.dev/icons?i=mssql,git,github,visualstudio,postman" />
 </p>
 
-## 📊 GitHub Statistics
+<h2 align="center">
+  📊 GitHub Statistics</h2>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=youssefzidan-crypto&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />

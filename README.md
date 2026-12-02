@@ -1,47 +1,58 @@
 <h1 align="center">Hi 👋, I'm Youssef Moataz</h1>
-<h3 align="center">Full Stack .NET Developer | Software Developer</h3>
+
+<h3 align="center">Full Stack .NET Developer | C# | ASP.NET Core</h3>
 
 <p align="center">
-  Building scalable, efficient, and user-friendly web applications.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Full+Stack+.NET+Developer;Backend+Development+Enthusiast;Building+Scalable+Web+Applications" alt="Typing SVG" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 💻 Full Stack .NET Developer focused on C# and ASP.NET Core.
 - ⚙️ Interested in Backend Development and RESTful APIs.
 - 🗄️ Working with SQL Server and Entity Framework Core.
-- 🌱 Always learning and improving my software engineering skills.
-- 🎯 Aspiring to contribute to professional software engineering teams.
+- 🌱 Continuously improving my software engineering skills.
+- 🎯 Passionate about building scalable and maintainable applications.
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-**Backend Development**
-- C#
-- .NET
-- ASP.NET Core
-- Web API
-- Entity Framework Core
-- LINQ
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" />
+</p>
 
-**Frontend Development**
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
+</p>
 
-**Database**
-- SQL Server
-- SQL
+### Database & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mssql,git,github,visualstudio,postman" />
+</p>
 
-**Tools**
-- Git
-- GitHub
-- Visual Studio
-- Postman
+## 📊 GitHub Statistics
 
-### 🤝 Connect With Me
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=youssefzidan-crypto&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</p>
 
-- LinkedIn: [Youssef Moataz](https://www.linkedin.com/in/youssef-moataz-dev)
-- Email: youssef.3m.zidan@gmail.com
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssefzidan-crypto&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/youssef-moataz-dev">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="mailto:youssef.3m.zidan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>

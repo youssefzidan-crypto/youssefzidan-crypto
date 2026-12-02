@@ -1,16 +1,47 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Youssef Moataz</h1>
+<h3 align="center">Full Stack .NET Developer | Software Developer</h3>
 
-<!--
-**youssefzidan-crypto/youssefzidan-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Building scalable, efficient, and user-friendly web applications.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+- 💻 Full Stack .NET Developer focused on C# and ASP.NET Core.
+- ⚙️ Interested in Backend Development and RESTful APIs.
+- 🗄️ Working with SQL Server and Entity Framework Core.
+- 🌱 Always learning and improving my software engineering skills.
+- 🎯 Aspiring to contribute to professional software engineering teams.
+
+### 🛠️ Technical Skills
+
+**Backend Development**
+- C#
+- .NET
+- ASP.NET Core
+- Web API
+- Entity Framework Core
+- LINQ
+
+**Frontend Development**
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+
+**Database**
+- SQL Server
+- SQL
+
+**Tools**
+- Git
+- GitHub
+- Visual Studio
+- Postman
+
+### 🤝 Connect With Me
+
+- LinkedIn: [Youssef Moataz](https://www.linkedin.com/in/youssef-moataz-dev)
+- Email: youssef.3m.zidan@gmail.com
